@@ -1,8 +1,8 @@
 # DealHound — Black Friday 2026 deals, checked
 
-[![black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![rank](https://make.fun/badge/black-friday-deal-finder-01/shiryuu156/black-friday-deal-finder-01/rank.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![reward](https://make.fun/badge/black-friday-deal-finder-01/reward.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/shiryuu156/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/shiryuu156/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A static Black Friday deal finder: 29 real deals from Amazon, Best Buy and
 Walmart, each with its store, sale price, usual price, discount, an honest
